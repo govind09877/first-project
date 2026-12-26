@@ -12,9 +12,11 @@ profit and ratings.
 - pgAdmin
 
 ## Dataset
-- Source: [dataset name and link]
-- Size: [number] movies
-- Main columns: original_title, budget, revenue, genre_1, genre_2,
+## Dataset
+- Source: [TMDB 5000 Movie Dataset (Kaggle)](https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata)
+- Original data: The Movie Database (TMDB)
+- Size: 4,803 movies, 20 columns
+- Main columns: original_title, budget, revenue, genres,
   release_date, runtime, vote_average, vote_count
 
 ## Data Preparation
